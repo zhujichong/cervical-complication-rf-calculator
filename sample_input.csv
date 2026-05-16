@@ -1,0 +1,2 @@
+﻿Age,Gender,BMI,Smoking,Hypertension,Diabetes_mellitus,Coronary_heart_disease,Cerebrovascular_disease,OPLL,OALL,Cervical_instability,Osteoporosis,History_of_cervical_spine_surgery,Neural_function_grade,Preoperative_VAS_score,WBC,RBC,HCT,PLT,hs_CRP,ESR,ALB,PAB,ChE,BUN,Cr,Cys_C,Ccr
+55.0,1.0,23.37,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,8.93,4.41,0.391,235.0,2.0,13.0,39.7,247.9,8086.5,4.99,64.0,0.83,100.0
